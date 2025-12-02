@@ -18,7 +18,7 @@ class FinanceRecord(BaseModel):
     currency: str = Field(default="CNY", description="货币类型，如CNY、USD等")
 
 class FinaceAgent:
-    def __init__(self, api_key: str = "sk-f5a2ff2c755146e2aa94525b683eb7a2", base_url: str = "https://api.deepseek.com/v1", 
+    def __init__(self, api_key: str = "api", base_url: str = "https://api.deepseek.com/v1", 
                  model: str = "deepseek-chat", csv_path: str = "finance_records.csv"):
         """
         初始化财务助手
@@ -125,4 +125,5 @@ def main():
     agent.run(folder_path)
 
 if __name__ == "__main__":
+
     main()
